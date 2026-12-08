@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const subject = encodeURIComponent("Pesan website NANSOLIX — " + data.get("topic"));
     const body = encodeURIComponent(`Nama: ${data.get("name")}\nEmail: ${data.get("email")}\nTopik: ${data.get("topic")}\n\n${data.get("message")}`);
     const status = document.getElementById("formStatus");
-    status.textContent = "Membuka aplikasi email. Alamat penerima resmi perlu dikonfigurasi sebelum publikasi.";
-    window.location.href = `mailto:?subject=${subject}&body=${body}`;
+    status.textContent = "Membuka aplikasi email untuk mengirim pesan ke NANSOLIX.";
+    window.location.href = `mailto:nansolix@gmail.com?subject=${subject}&body=${body}`;
   });
 });

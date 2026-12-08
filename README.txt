@@ -1,29 +1,47 @@
-NANSOLIX WEBSITE V2
-====================
+NANSOLIXSITE
+============
 
-Isi:
+Website resmi NANSOLIX
+Tagline: Teknologi, inovasi, dan solusi digital.
+
+WEBSITE
+https://nansolix.github.io/nansolixsite/
+
+REPOSITORY
+https://github.com/nansolix/nansolixsite
+
+STRUKTUR
 - index.html       Beranda
 - about.html       Profil perusahaan
 - services.html    Fokus layanan
 - products.html    Produk dan proyek
 - team.html        Struktur NANSOLIXTEAM
 - news.html        Berita dan pembaruan
-- contact.html     Formulir pembuka aplikasi email
+- contact.html     Formulir kontak
+- sitemap.xml      Peta situs
+- robots.txt       Instruksi crawler
 - assets/css/style.css
 - assets/js/main.js
 
-MENJALANKAN LOKAL DI TERMUX
-1. Ekstrak folder NANSOLIX-WEBSITE-V2.
-2. Masuk ke folder hasil ekstrak.
-3. Jalankan: python -m http.server 8080
-4. Buka: http://127.0.0.1:8080
+MENJALANKAN LOKAL
+1. Masuk ke folder repository.
+2. Jalankan: python -m http.server 8080
+3. Buka: http://127.0.0.1:8080
 
-CATATAN SEBELUM PUBLIKASI
-- Formulir kontak menggunakan mailto tanpa backend dan belum mengirim ke server.
-- Alamat email penerima belum diisi. Konfigurasikan alamat resmi setelah dikonfirmasi.
-- Visi/misi adalah draf awal.
-- Layanan dan produk ditampilkan sebagai fokus pengembangan, bukan klaim layanan komersial yang telah tersedia.
-- Struktur NANSOLIXTEAM menjelaskan spesialis virtual, bukan 31 karyawan manusia.
-- Belum ada analytics, database, login, CMS, atau backend.
-- Jangan masukkan rahasia, API key, atau data pelanggan ke website statis.
-- Pastikan semua klaim, kontak, legalitas, dan materi merek diperiksa sebelum publikasi.
+KONTAK
+Email resmi: nansolix@gmail.com
+
+Formulir kontak menggunakan mailto. Pesan disiapkan
+di aplikasi email perangkat dan dikirim oleh pengguna.
+Website tidak menyimpan pesan ke server.
+
+CATATAN
+- Visi dan misi masih merupakan pernyataan awal.
+- Layanan dan produk menjelaskan fokus pengembangan,
+  bukan klaim bahwa seluruhnya tersedia secara komersial.
+- NANSOLIXTEAM merupakan struktur spesialis virtual,
+  bukan pernyataan bahwa terdapat 31 karyawan manusia.
+- Website belum menggunakan database, login, CMS,
+  atau backend.
+- Jangan memasukkan API key, rahasia, atau data pelanggan
+  ke dalam repository publik.
